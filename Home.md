@@ -10,6 +10,6 @@ Atlauncher: <incoming>
 
 Config Changes
 
-Known Issues
+[Known Issues](https://github.com/Haggle1996/RevolutionPack/issues)
 
 Getting Started
