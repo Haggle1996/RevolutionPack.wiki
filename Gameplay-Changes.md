@@ -1,8 +1,42 @@
 #Gameplay Changes
-This page outlines the various game play changes to individual mods. If you can't find or create your favorite recipe, this page is your first stop before logging an issue in the tracker.
+This page outlines the various game play changes to individual mods. There are quite a few and most can be found in NEI. If you can't find or create your favorite recipe, this page is your last stop before logging an issue in the tracker.
 
 ##Botania
 - Manasteel requires RotaryCraft HSLA Steel
+
+##Ender IO
+- All machines require HSLA Steel instead of Iron
+- Dark Steel requires an HSLA ingot instead of Iron
+
+##ExtraUtilities
+- Magnum torch disabled
+- Angel Ring disabled
+- Ender Lilies can only be found in the End
+
+##Forestry
+- Disabled Ore Gen
+
+##Iguana Tinker Tweaks
+- Vanilla tools can only be used for crafting
+- Only Botania, RotaryCraft, Tinkers Construct, and ThaumCraft tools should function in the world -- let me know if you find something that works but shouldn't.
+
+##JABBA
+- Removed Diamond Dolly
+
+##Plant Mega Pack
+- Added plants to missing biomes
+
+##RailCraft
+- Removed poor ores
+- Removed Steel armor and tools
+
+##RandomThings
+- Disabled Spirit Binder
+- Can sleep through Blood Moons
+
+##RotaryCraft
+- RotaryCraft Coal Coke replaces BuildCraft Coal Coke, and can be used like BC Coal Coke
+- HSLA Block added to <ore:blockHSLA> oredict
 
 ##Thermal Foundation
 - Copper only spawns in surface seams
@@ -14,6 +48,7 @@ This page outlines the various game play changes to individual mods. If you can'
 
 ##Tinker's Construct
 - Unified ore so that the Smeltery produces RotaryCraft equivalents where possible (copper, tin, aluminum, silver)
+- Ore Berries are turned off
 
 ##Vanilla
 - Coal spawn in surface seams only.
@@ -22,3 +57,6 @@ This page outlines the various game play changes to individual mods. If you can'
 - Redstone spawns in large fractal veins above y-level 2, but only 1 in 20 chunks
 - Diamonds spawn in small veins, between y-level 0 and 16
 - Lapis spawns in large veins above y-level 10, but only 1 in 20 chunks
+- All Vanilla metal armor can no longer be crafted (diamond, iron, golden)
+- Cauldron requires HSLA Base plates
+- Bucket requires HSLA Base plates
