@@ -1,20 +1,29 @@
 #Gameplay Changes
 This page outlines the various game play changes to individual mods. There are quite a few and most can be found in NEI. If you can't find or create your favorite recipe, this page is your last stop before logging an issue in the tracker.
 
+##General changes
+- RF power generation should be done through RotaryCraft, ReactorCraft, BigReactors, or Advanced EnderIO generators
+
 ##Botania
 - Manasteel requires RotaryCraft HSLA Steel
+
+##BuildCraft
+- Removed BuildCraft engines except for Redstone
 
 ##Ender IO
 - All machines require HSLA Steel instead of Iron
 - Dark Steel requires an HSLA ingot instead of Iron
+- Removed Stirling Generator
 
 ##ExtraUtilities
 - Magnum torch disabled
 - Angel Ring disabled
 - Ender Lilies can only be found in the End
+- Removed generators
 
 ##Forestry
 - Disabled Ore Gen
+- Removed forestry engines
 
 ##Iguana Tinker Tweaks
 - Vanilla tools can only be used for crafting
