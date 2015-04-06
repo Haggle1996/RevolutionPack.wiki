@@ -13,7 +13,7 @@ This page outlines the various game play changes to individual mods. There are q
 - Removed BuildCraft engines except for Redstone
 
 ##Ender IO
-- All machines require HSLA or RailCraft steel instead of Iron
+- All machines require steel instead of Iron
 - Dark Steel requires a steel plate instead of Iron
 
 ##ExtraUtilities
