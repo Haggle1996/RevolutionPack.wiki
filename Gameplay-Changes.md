@@ -24,7 +24,7 @@ This page outlines the various game play changes to individual mods. There are q
 
 ##Forestry
 - Disabled Ore Gen
-- Removed forestry engines
+- Forestry engines require steel plates
 
 ##Iguana Tinker Tweaks
 - Vanilla tools can only be used for crafting
