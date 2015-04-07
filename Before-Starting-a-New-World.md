@@ -1,4 +1,4 @@
-#Before Starting a New World
+##Alternate Terrain Generator (ATG) or Biomes O' Plenty (BoP)
 When starting a new world, you have a couple of world type options -- either Biomes O' Plenty or ATG-Alternate Terrain Generator. I highly recommend changing your world type to ATG -- it generates more realistic rolling hills and surface forms, using the BoP biomes. However, on minimal-memory machines, ATG may cause problems some hiccups during world generation (there are some workarounds, however). Combined with the Big Trees and Streams mods, an ATG world will be unique and intriguing compared to most Minecraft worlds.
 
 I also recommend enabling cheats -- just in case -- but if you're the kind that's susceptible to temptation, you can leave it off. We have another alternative in-game.
