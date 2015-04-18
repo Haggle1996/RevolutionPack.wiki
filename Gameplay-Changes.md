@@ -2,15 +2,18 @@
 This page outlines the various game play changes to individual mods. There are quite a few and most can be found in NEI. If you can't find or create your favorite recipe, this page is your last stop before logging an issue in the tracker.
 
 ##General changes
-- Initial RF power generation should be done through RotaryCraft
-- You will need RailCraft steel in quantity
+- Early game RF power is best provided through RotaryCraft's Rotational Dynamo
+- You will need RailCraft steel and RotaryCraft HSLA Steel in quantity.
+- Ore generates in large but rare veins. It may take a bit longer to find iron, but its not uncommon to get 100 ore from one vein.
+- Most machines require RailCraft steel (plates, blocks, or ingots), RotaryCraft HSLA Steel, or both. Many machines require RotaryCraft parts to complete.
 
 ##Botania
 - Manasteel requires RotaryCraft HSLA Steel
 - Mana Flux Field is disabled
 
 ##BuildCraft
-- Removed BuildCraft engines except for Redstone
+- BuildCraft engines require RotaryCraft engines instead of pistons
+- Quarry requires a bedrock breaker and heat ray -- you'll need Tungsten before you can make it
 
 ##Ender IO
 - All machines require steel instead of Iron
@@ -20,7 +23,8 @@ This page outlines the various game play changes to individual mods. There are q
 - Magnum torch disabled
 - Angel Ring disabled
 - Ender Lilies can only be found in the End
-- Removed generators
+- Generators are much more expensive to build
+- Ender Quarry requires a bedrock breaker and heat ray to construct.
 
 ##Forestry
 - Disabled Ore Gen
@@ -43,10 +47,6 @@ This page outlines the various game play changes to individual mods. There are q
 ##RandomThings
 - Disabled Spirit Binder
 - Can sleep through Blood Moons
-
-##RotaryCraft
-- RotaryCraft Coal Coke replaces BuildCraft Coal Coke, and can be used like BC Coal Coke
-- HSLA Block added to <ore:blockHSLA> oredict
 
 ##Thermal Foundation
 - Copper only spawns in surface seams
