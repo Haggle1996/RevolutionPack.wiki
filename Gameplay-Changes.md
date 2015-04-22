@@ -8,7 +8,6 @@ This page outlines the various game play changes to individual mods. There are q
 - Most machines require RailCraft steel (plates, blocks, or ingots), RotaryCraft HSLA Steel, or both. Many machines require RotaryCraft parts to complete.
 
 ##Botania
-- Manasteel requires RotaryCraft HSLA Steel
 - Mana Flux Field is disabled
 
 ##BuildCraft
