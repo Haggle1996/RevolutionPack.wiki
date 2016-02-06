@@ -14,3 +14,8 @@ I was at x898 y89 z222 taking this pic
 
 ![](http://s2.postimg.org/6991jim5l/2016_02_06_00_22_41.png)
 
+4) 1172100275971401667
+Dev server seed, at someones house
+
+![](http://s14.postimg.org/ixcy4bnz5/2016_02_06_00_50_16.png)
+
