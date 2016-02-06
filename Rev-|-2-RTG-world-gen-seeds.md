@@ -5,10 +5,12 @@ Here is a List of RTG world gen seeds that i have found using the recommended Mo
 No picture =(
 
 2) 8702658279998949762 
+Close to spawn
 
-![Close to spawn](http://s29.postimg.org/8o26kzyzb/2016_02_05_23_58_15.png)
+![](http://s29.postimg.org/8o26kzyzb/2016_02_05_23_58_15.png)
 
 3) -5373262241780958783
+I was at x898 y89 z222 taking this pic
 
-![I was at x898 y89 z222 taking this pic](http://s2.postimg.org/6991jim5l/2016_02_06_00_22_41.png)
+![](http://s2.postimg.org/6991jim5l/2016_02_06_00_22_41.png)
 
