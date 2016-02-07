@@ -25,3 +25,5 @@ The Morning seed sews many possibilities
 ![](http://s16.postimg.org/9fkg9fmx1/2016_02_06_01_02_00.png) 
 
 
+6) Goodbye Cruel World
+Start off in a swampy Island next to a Village of murders
